@@ -21,12 +21,10 @@ Installation
 
 Utilisation
 
-```bash
 git clone https://github.com/Nathan-SMID/poste-collecte.git
 chmod +x poste-collecte/scripts/etat_systeme.sh
 mkdir -p ~/rapports
 ./poste-collecte/scripts/etat_systeme.sh ~/rapports
-```
 
 Auteur
 
